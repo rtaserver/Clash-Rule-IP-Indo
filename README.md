@@ -1,6 +1,6 @@
 - Script untuk menambahkan IP Address BGP yang terdaftar di Router NICE(OIXP)
 - ke RouterOS dalam ADDRESS-LIST dengan nama "nice"
 - Script created by: Valens Riyadi @ www.mikrotik.co.id
-- Generated at 28 December 2026 05:00:31 WIB ... 20486 lines
-- Generated in 29.714 seconds
+- Generated at 29 December 2026 04:00:25 WIB ... 20465 lines
+- Generated in 23.97 seconds
 - How-to: http://www.mikrotik.co.id/artikel_lihat.php?id=23
